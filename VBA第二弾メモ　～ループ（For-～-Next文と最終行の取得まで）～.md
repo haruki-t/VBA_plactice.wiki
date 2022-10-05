@@ -63,7 +63,7 @@ End Sub
 #### サンプル
 
 ```
-Sub Seikyu()
+Sub Seikyunorensyu()
 
     '請求書のタイトル行を取得する
     Dim r As Integer
