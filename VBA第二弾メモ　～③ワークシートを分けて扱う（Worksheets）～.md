@@ -52,6 +52,9 @@ End Sub
     Dim r As Integer
     r = Worksheets("請求書").Range("B8").Row
 
+    '操作パネルから請求書へ宛名を移す
+    Worksheets("請求書").Range("B4").Value = Worksheets("操作パネル").Range("B4").Value
+
     '請求書へ受注データを書き写す
     Dim LASTROW As Integer
     LASTROW = Worksheets("受注一覧").Cells(Rows.Count, 2).End(xlUp).Row
