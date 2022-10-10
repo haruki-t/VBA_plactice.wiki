@@ -72,3 +72,18 @@ End Sub
     
 End Sub
 ```
+
+## その他のWorksheetsオブジェクトの主なプロパティ・メソッド一覧
+
+| プロパティ名 | 概要 | 記載例 |
+| ---- | --- | --- |
+| Name | ワークシート名 | MsgBox Worksheets(1).Name	'1番目のシート名を出力 |
+| Visible | 表示するかどうか | Worksheets("請求書").Visible = False	'Trueにすると再表示 |
+
+| メソッド名 | 概要 | 記載例 |
+| ---- | --- | --- |
+| Add | シートを追加 | Worksheets.Add after:=Worksheets("請求書") |
+| Copy | コピー | Worksheets("受注一覧").Copy after:=Worksheets("請求書") |
+| Delete | 削除 | Worksheets("受注一覧").Delete |
+| Move | 移動 | Worksheets.("受注一覧").Move after:=Worksheets("請求書") |
+| Activate | 操作対象にする | Worksheets("請求書").Activate |
