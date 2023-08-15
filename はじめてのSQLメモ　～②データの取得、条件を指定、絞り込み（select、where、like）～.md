@@ -45,5 +45,12 @@
 
 > 例：「中」から始まる苗字のユーザ一覧の取得  
 > select * from users where last_name like '中%';
+
 > 例：「子」で終わる3文字の名前のユーザ一覧の取得  
 > select * from users  where first_name like '__子';
+
+## 取得件数を制限する（limit）
+### 構文  
+> select 列1,列2・・・ from テーブル名 limit （取得を開始したい場所、つまりオフセット） 取得したい件数;  
+> 例：商品一覧から10件取得  
+> select * from products limit 10:
